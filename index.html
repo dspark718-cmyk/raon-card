@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>종합청소라온 디지털 명함</title>
+<meta name="description" content="제주 전 지역 출장 · 무료 방문 견적 | 당근 평점 5.0 · 후기 262 | 010-7110-1690">
+
+<!-- OpenGraph / KakaoTalk Link Preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="종합청소라온">
+<meta property="og:url" content="https://dspark718-cmyk.github.io/raon-card/">
+<meta property="og:title" content="종합청소라온 디지털 명함">
+<meta property="og:description" content="제주 전 지역 출장 · 무료 방문 견적 · 당근 ★5.0 (후기 262) · 010-7110-1690">
+<meta property="og:image" content="https://dspark718-cmyk.github.io/raon-card/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="종합청소라온 디지털 명함">
+<meta name="twitter:description" content="제주 전 지역 출장 · 무료 방문 견적 · 당근 ★5.0 (후기 262)">
+<meta name="twitter:image" content="https://dspark718-cmyk.github.io/raon-card/og-card.jpg">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Do+Hyeon&display=swap">
+
+<style>
+:root {
+  --desk: #e4ebf0;
+  --desk-accent: #d3e0e9;
+  --paper: #f9fbfc;
+  --paper-soft: #eef3f7;
+  --ink: #172631;
+  --ink-sub: #475b69;
+  --line: rgba(23, 38, 49, 0.10);
+  --brand: #0c6f9c;
+  --brand-deep: #09587d;
+  --brand-soft: rgba(12, 111, 156, 0.09);
+  --shadow-card: 0 18px 42px rgba(15, 36, 52, 0.13), 0 3px 10px rgba(15, 36, 52, 0.06);
+  --shadow-btn: 0 4px 12px rgba(12, 111, 156, 0.22);
+  --radius-card: 24px;
+  --radius-item: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --desk: #0d151c;
+    --desk-accent: #13202b;
+    --paper: #16222c;
+    --paper-soft: #1d2c38;
+    --ink: #edf4f8;
+    --ink-sub: #a3b6c4;
+    --line: rgba(237, 244, 248, 0.11);
+    --brand: #48bbea;
+    --brand-deep: #74d0f5;
+    --brand-soft: rgba(72, 187, 234, 0.14);
+    --shadow-card: 0 22px 48px rgba(0, 0, 0, 0.45), 0 2px 8px rgba(0, 0, 0, 0.25);
+    --shadow-btn: 0 4px 14px rgba(0, 0, 0, 0.35);
+  }
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background:
+    radial-gradient(120% 70% at 15% 0%, var(--desk-accent) 0%, transparent 60%),
+    var(--desk);
+  color: var(--ink);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+  min-height: 100%;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 18px 16px calc(36px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+@media (min-width: 820px) {
+  .wrap {
+    max-width: 880px;
+    padding: 36px 24px 48px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+  }
+  .col-left, .col-right {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 819px) {
+  .col-left, .col-right {
+    display: contents;
+  }
+}
+
+.card-face {
+  background: var(--paper);
+  border-radius: var(--radius-card);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background: #5b8cb2;
+  overflow: hidden;
+}
+
+.hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 45%;
+  display: block;
+}
+
+.hero-frame::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 52px;
+  background: linear-gradient(to bottom, transparent, var(--paper));
+  pointer-events: none;
+}
+
+.identity {
+  padding: 6px 22px 22px;
+  text-align: center;
+}
+
+.brand-name {
+  margin: 0;
+  font-family: "Do Hyeon", "Pretendard", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  line-height: 1.18;
+}
+
+.owner-line {
+  margin: 4px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.tagline {
+  margin: 10px 0 0;
+  font-size: 14.5px;
+  color: var(--ink-sub);
+}
+
+.badges {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.badge {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--paper-soft);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+
+.phone-box {
+  margin-top: 18px;
+  padding: 13px 16px;
+  border-radius: 16px;
+  background: var(--paper-soft);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.phone-meta {
+  text-align: left;
+  min-width: 0;
+}
+
+.phone-label {
+  font-size: 12px;
+  color: var(--ink-sub);
+  display: block;
+}
+
+.phone-number {
+  font-family: "Barlow Condensed", "Pretendard", sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.copy-mini {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.copy-mini:active {
+  transform: scale(0.96);
+  background: var(--brand-soft);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.act-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 68px;
+  padding: 10px 6px;
+  border-radius: 18px;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  font-family: inherit;
+  box-shadow: 0 6px 18px rgba(15, 36, 52, 0.06);
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.act-btn:active {
+  transform: scale(0.96);
+}
+
+.act-btn.primary {
+  background: var(--brand);
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: var(--shadow-btn);
+}
+
+@media (prefers-color-scheme: dark) {
+  .act-btn.primary {
+    color: #081822;
+  }
+}
+
+.glyph {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.section {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: 0 10px 26px rgba(15, 36, 52, 0.06);
+}
+
+.sec-title {
+  margin: 0 0 12px;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sec-sub {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ink-sub);
+}
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.svc {
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 8px 13px;
+  border-radius: 12px;
+  background: var(--brand-soft);
+  color: var(--brand-deep);
+}
+
+@media (prefers-color-scheme: dark) {
+  .svc {
+    color: var(--brand);
+  }
+}
+
+.channels {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ch-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  padding: 10px 14px;
+  border-radius: var(--radius-item);
+  background: var(--paper-soft);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.ch-link:active {
+  transform: scale(0.985);
+  background: var(--brand-soft);
+}
+
+.ch-link.featured {
+  background: var(--brand-soft);
+  border-color: rgba(12, 111, 156, 0.28);
+}
+
+@media (prefers-color-scheme: dark) {
+  .ch-link.featured {
+    border-color: rgba(72, 187, 234, 0.34);
+  }
+}
+
+.ch-link.featured .ch-name {
+  color: var(--brand-deep);
+}
+
+@media (prefers-color-scheme: dark) {
+  .ch-link.featured .ch-name {
+    color: var(--brand);
+  }
+}
+
+.ch-link.featured .ch-desc {
+  color: var(--ink);
+  white-space: normal;
+}
+
+.ch-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ch-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ch-desc {
+  font-size: 12.5px;
+  color: var(--ink-sub);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ch-arrow {
+  width: 18px;
+  height: 18px;
+  color: var(--ink-sub);
+  flex-shrink: 0;
+}
+
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.info-text {
+  min-width: 0;
+}
+
+.info-k {
+  font-size: 12px;
+  color: var(--ink-sub);
+  display: block;
+}
+
+.info-v {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.divider {
+  height: 1px;
+  background: var(--line);
+}
+
+.place-btn {
+  margin-top: 12px;
+  width: 100%;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 14px;
+  background: var(--paper-soft);
+  border: 1px solid var(--line);
+  color: var(--brand-deep);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.12s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .place-btn {
+    color: var(--brand);
+  }
+}
+
+.place-btn:active {
+  transform: scale(0.985);
+}
+
+.note-bar {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--ink-sub);
+  padding: 6px 8px 0;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(24px + env(safe-area-inset-bottom));
+  transform: translateX(-50%) translateY(20px);
+  background: rgba(23, 38, 49, 0.94);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 999px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  z-index: 50;
+  white-space: nowrap;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="col-left">
+      <section class="card-face" aria-label="종합청소라온 명함">
+        <div class="hero-frame">
+          <img src="logo-hero.jpg" alt="종합청소라온 로고">
+        </div>
+        <div class="identity">
+          <h1 class="brand-name">종합청소라온</h1>
+          <p class="owner-line">박대성 대표</p>
+          <p class="tagline">제주 전 지역 출장 · 무료 방문 견적<br>깨끗함으로 보답하는 종합청소 전문업체</p>
+          <div class="badges">
+            <span class="badge">당근 ★ 5.0 · 후기 262</span>
+            <span class="badge">단골 886</span>
+            <span class="badge">24시간 · 연중무휴</span>
+            <span class="badge">탐나는전 가능</span>
+          </div>
+          <div class="phone-box">
+            <div class="phone-meta">
+              <span class="phone-label">직통 문의 (무료 방문 견적)</span>
+              <a class="phone-number" href="tel:01071101690">010-7110-1690</a>
+            </div>
+            <button type="button" class="copy-mini" id="copyPhoneBtn">번호 복사</button>
+          </div>
+        </div>
+      </section>
+
+      <nav class="actions" aria-label="빠른 연락">
+        <a class="act-btn primary" href="tel:01071101690">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>전화 걸기</span>
+        </a>
+        <a class="act-btn" href="sms:01071101690">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>문자 문의</span>
+        </a>
+        <a class="act-btn" id="saveContactBtn" download="종합청소라온_박대성.vcf" href="#">
+          <svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>연락처 저장</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="col-right">
+      <section class="section">
+        <h2 class="sec-title">전문 분야 <span class="sec-sub">가정 · 상가 · 건물</span></h2>
+        <div class="services">
+          <span class="svc">입주 · 이사 청소</span>
+          <span class="svc">준공 청소</span>
+          <span class="svc">에어컨 청소</span>
+          <span class="svc">유리창 · 외벽</span>
+          <span class="svc">간판 · 어닝</span>
+          <span class="svc">카페 · 상가 정기</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="sec-title">시공 사례 · 채널</h2>
+        <div class="channels">
+          <a class="ch-link" href="https://www.daangn.com/kr/local-profile/%EB%9D%BC%EC%98%A8%ED%99%88%EC%BC%80%EC%96%B4-gaqffmf5g8hd/">
+            <div class="ch-main">
+              <span class="ch-name">당근 비즈프로필</span>
+              <span class="ch-desc">평점 5.0 · 후기 262 · 단골 886</span>
+            </div>
+            <svg class="ch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+          <a class="ch-link featured" href="https://m.blog.naver.com/raon_homecare_">
+            <div class="ch-main">
+              <span class="ch-name">네이버 블로그</span>
+              <span class="ch-desc">자세한 시공 내용은 블로그를 참고해 주세요.</span>
+            </div>
+            <svg class="ch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+          <a class="ch-link" href="https://www.instagram.com/raon_totalcleaning">
+            <div class="ch-main">
+              <span class="ch-name">인스타그램</span>
+              <span class="ch-desc">@raon_totalcleaning · 현장 릴스</span>
+            </div>
+            <svg class="ch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+          <a class="ch-link" href="https://www.threads.com/@raon_totalcleaning">
+            <div class="ch-main">
+              <span class="ch-name">스레드</span>
+              <span class="ch-desc">@raon_totalcleaning</span>
+            </div>
+            <svg class="ch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+          <a class="ch-link" href="https://naver.me/5zlAajyI">
+            <div class="ch-main">
+              <span class="ch-name">네이버 플레이스</span>
+              <span class="ch-desc">길찾기 · 위치 정보</span>
+            </div>
+            <svg class="ch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+          <a class="ch-link" href="https://talk.naver.com/w5tsfv">
+            <div class="ch-main">
+              <span class="ch-name">네이버 톡톡 문의</span>
+              <span class="ch-desc">사진 보내고 간편 견적 상담</span>
+            </div>
+            <svg class="ch-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="sec-title">사업장 정보</h2>
+        <div class="info-list">
+          <div class="info-row">
+            <div class="info-text">
+              <span class="info-k">주소</span>
+              <span class="info-v">제주 제주시 대통길 89</span>
+            </div>
+            <button type="button" class="copy-mini" id="copyAddrBtn">복사</button>
+          </div>
+          <div class="divider"></div>
+          <div class="info-row">
+            <div class="info-text">
+              <span class="info-k">안심번호 (플레이스)</span>
+              <span class="info-v">0507-1397-1690</span>
+            </div>
+            <button type="button" class="copy-mini" id="copySafeBtn">복사</button>
+          </div>
+          <div class="divider"></div>
+          <div class="info-row">
+            <div class="info-text">
+              <span class="info-k">영업 · 편의</span>
+              <span class="info-v">24시간 연중무휴 · 방문접수/출장 · 예약 · 주차</span>
+            </div>
+          </div>
+        </div>
+        <a class="place-btn" href="https://naver.me/5zlAajyI">
+          <svg class="glyph" style="width:18px;height:18px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>네이버 지도로 열기</span>
+        </a>
+      </section>
+
+      <p class="note-bar">종합청소라온 · 제주 전 지역 출장 청소</p>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 1800);
+  }
+
+  function copyText(text, label) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast(label + ' 복사됐어요');
+      }).catch(function () {
+        fallbackCopy(text, label);
+      });
+    } else {
+      fallbackCopy(text, label);
+    }
+  }
+
+  function fallbackCopy(text, label) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast(label + ' 복사됐어요');
+    } catch (e) {
+      showToast(text);
+    }
+    document.body.removeChild(ta);
+  }
+
+  document.getElementById('copyPhoneBtn').addEventListener('click', function () {
+    copyText('010-7110-1690', '전화번호가');
+  });
+
+  document.getElementById('copyAddrBtn').addEventListener('click', function () {
+    copyText('제주 제주시 대통길 89', '주소가');
+  });
+
+  document.getElementById('copySafeBtn').addEventListener('click', function () {
+    copyText('0507-1397-1690', '안심번호가');
+  });
+
+  var vcard = [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'N:박;대성;;;',
+    'FN:종합청소라온 박대성',
+    'ORG:종합청소라온',
+    'TITLE:대표',
+    'TEL;TYPE=CELL,VOICE:010-7110-1690',
+    'TEL;TYPE=WORK,VOICE:0507-1397-1690',
+    'ADR;TYPE=WORK:;;대통길 89;제주시;제주특별자치도;;KR',
+    'URL:https://naver.me/5zlAajyI',
+    'URL:https://m.blog.naver.com/raon_homecare_',
+    'NOTE:제주 전 지역 출장 청소 · 무료 방문 견적 (입주/이사/준공/에어컨/유리창/외벽/간판/정기청소) · 인스타 @raon_totalcleaning',
+    'END:VCARD'
+  ].join('\r\n');
+
+  var saveBtn = document.getElementById('saveContactBtn');
+  var dataUrl = 'data:text/vcard;charset=utf-8,' + encodeURIComponent(vcard);
+  saveBtn.setAttribute('href', dataUrl);
+})();
+</script>
+</body>
+</html>
